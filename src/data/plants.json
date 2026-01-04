@@ -1,0 +1,84 @@
+{
+  "plants": [
+    {
+      "id": 1,
+      "name": "Monstera Deliciosa",
+      "slug": "monstera-deliciosa",
+      "category": "indoor",
+      "description": "A popular indoor plant known for its large, split leaves and bold appearance.",
+      "price": 2500,
+      "isFeatured": true,
+      "image": "/images/Monstera.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Zamioculcas Zamiifolia",
+      "slug": "zamioculcas-zamiifolia",
+      "category": "indoor",
+      "description": "A low-maintenance indoor plant with glossy green leaves, ideal for beginners.",
+      "price": 1800,
+      "isFeatured": false,
+      "image": "/images/Zamioculcas.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Alocasia Dragon Scale",
+      "slug": "alocasia-dragon-scale",
+      "category": "indoor",
+      "description": "A striking plant with textured, scale-like leaves and a dramatic look.",
+      "price": 3200,
+      "isFeatured": true,
+      "image": "/images/alocasia.jpg"
+    },
+    {
+      "id": 4,
+      "name": "Sunflower",
+      "slug": "sunflower",
+      "category": "outdoor",
+      "description": "A tall outdoor plant known for its bright yellow flowers and sun-facing blooms.",
+      "price": 900,
+      "isFeatured": true,
+      "image": "/images/Sunflower.jpg"
+    },
+    {
+      "id": 5,
+      "name": "Rose",
+      "slug": "rose",
+      "category": "outdoor",
+      "description": "A classic flowering plant admired for its beauty and wide variety of colors.",
+      "price": 1500,
+      "isFeatured": false,
+      "image": "/images/Rose.jpg"
+    },
+    {
+      "id": 6,
+      "name": "Lavender",
+      "slug": "lavender",
+      "category": "outdoor",
+      "description": "A fragrant outdoor plant valued for its purple flowers and calming scent.",
+      "price": 1300,
+      "isFeatured": false,
+      "image": "/images/Lavendar.jpg"
+    },
+    {
+      "id": 7,
+      "name": "Echeveria",
+      "slug": "echeveria",
+      "category": "succulent",
+      "description": "A compact succulent with rosette-shaped leaves, perfect for small spaces.",
+      "price": 700,
+      "isFeatured": false,
+      "image": "/images/echeveria.jpg"
+    },
+    {
+      "id": 8,
+      "name": "Haworthia",
+      "slug": "haworthia",
+      "category": "succulent",
+      "description": "A hardy succulent with striped leaves that thrives in indirect light.",
+      "price": 650,
+      "isFeatured": false,
+      "image": "/images/haworthia.jpg"
+    }
+  ]
+}
